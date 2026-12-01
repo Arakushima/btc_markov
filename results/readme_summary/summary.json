@@ -1,0 +1,110 @@
+{
+  "scope": "Display of saved results; no model fitting or formal evaluation rerun.",
+  "origin_start": "2024-01-01",
+  "origin_end": "2026-09-25",
+  "label_end": "2026-09-30",
+  "frozen_commit": "af49df367c9792054b7a9cd8a90951dd1719d22c",
+  "n": 871,
+  "calendar_origins": 999,
+  "assets": {
+    "BTCUSDT": {
+      "markov": {
+        "n": 871,
+        "brier": 0.2525841767630182
+      },
+      "pooled": {
+        "n": 871,
+        "brier": 0.2512676209749267
+      },
+      "state": {
+        "n": 871,
+        "brier": 0.2520598681174285
+      }
+    },
+    "ETHUSDT": {
+      "markov": {
+        "n": 863,
+        "brier": 0.2553522118618894
+      },
+      "pooled": {
+        "n": 863,
+        "brier": 0.2525775371416822
+      },
+      "state": {
+        "n": 863,
+        "brier": 0.25333055108116315
+      }
+    },
+    "SOLUSDT": {
+      "markov": {
+        "n": 862,
+        "brier": 0.25531498583834517
+      },
+      "pooled": {
+        "n": 862,
+        "brier": 0.2545052560161066
+      },
+      "state": {
+        "n": 862,
+        "brier": 0.25421285687525164
+      }
+    }
+  },
+  "primary": {
+    "definition": "Brier_direct_state - Brier_Markov",
+    "delta": -0.0005243086455897541,
+    "ci_lower": -0.005621175117573444,
+    "ci_upper": 0.004704458129279632,
+    "ci_level": 0.95,
+    "decision": "uncertain",
+    "bootstrap_samples": 2000,
+    "bootstrap_mean_block": 10
+  },
+  "constant_half_reference": {
+    "status": "Post-hoc descriptive reference; not preregistered.",
+    "probability": 0.5,
+    "n": 871,
+    "brier": 0.25,
+    "significance_test_performed": false
+  },
+  "diagnostics_2023": {
+    "CK": {
+      "raw_p": 0.809,
+      "holm_p": 0.809
+    },
+    "Residence": {
+      "raw_p": 0.328,
+      "holm_p": 0.656
+    }
+  },
+  "holm": {
+    "alpha": 0.05,
+    "families": {
+      "primary": {
+        "tests": 2,
+        "rejected": 0
+      },
+      "exploratory": {
+        "tests": 8,
+        "rejected": 0
+      }
+    },
+    "total_tests": 10,
+    "total_rejected": 0,
+    "joint_ten_test_error_control_claim": false
+  },
+  "source_sha256": {
+    "results/holdout_evaluation/status.json": "0a441d60eca7932844c6939f49d22f26238763e2d079b11e567859c288f0a53f",
+    "results/holdout_evaluation/config.json": "ec56b76342318429ded4a90d7d34b4d04b4bfd733f9609bfaf82ef3e87c24d2a",
+    "results/holdout_evaluation/BTCUSDT/summary.csv": "473f3d5858866e470e3fa099f7046e256965f069a7c9af0329f164b0e330a9b7",
+    "results/holdout_evaluation/ETHUSDT/summary.csv": "dae37d23e512c60e80638e6e587d0c44dd4292f6569d06dde05340eb151cf679",
+    "results/holdout_evaluation/SOLUSDT/summary.csv": "f44828ed826ee44699adffa2af09a3a11aeb631bf7385969688fe76e85ad73bc",
+    "results/holdout_evaluation/BTCUSDT/daily_losses.csv": "ae8c930953cd1122eafee987b699abe9fbe59e150d8de0d16d6fee01a35c5282",
+    "results/holdout_evaluation/BTCUSDT/forecasts.csv": "2cda85e4a8debde5e1298f4adc63deb480bbae9f35de6d8e47c9ba9397036365",
+    "results/holdout_evaluation/BTCUSDT/labels.csv": "fd6595992a2486cd5b63c64992ae7c76af5e4ea068d062909263eefdf49a73df",
+    "results/holdout_evaluation/BTCUSDT/comparisons.csv": "cfd643b072fb5510949b17779cea0da613003b81edb4f30e23e637a61311f39c",
+    "results/holdout_evaluation/BTCUSDT/bootstrap.csv": "18442766141e9e11729d8f9b4d338a5a2a8ba502d3d5336b55a5c8986ed0ca47",
+    "results/part_b_development/diagnostics.csv": "6e387190d4896b9623c8839b0c8b30e12f894f9a3545ef9b4a26392c3c65c7b0",
+    "research/part_b_config.json": "408f008c84441f9c8578f2177e7f9c04a9fde8a079e5da8d87016a9b0ecf13df"
+  }
+}
